@@ -325,3 +325,22 @@
     }
   }
 }
+
+/* CV download button under the bio */
+.author__cv-btn {
+  display: inline-block;
+  margin-top: 0.6em;
+  margin-bottom: 1em;
+  padding: 0.35em 0.9em;
+  font-size: $type-size-6;
+  font-weight: bold;
+  color: var(--global-text-color);
+  text-decoration: none;
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+
+  &:hover {
+    color: var(--global-bg-color);
+    background-color: var(--global-text-color);
+  }
+}

@@ -1,0 +1,11 @@
+{% comment %}
+  Compact publication entry for the single-page home.
+  Authors are taken from the citation, which starts with "Authors. &quot;Title.&quot; ...".
+{% endcomment %}
+{% assign pub_authors = post.citation | split: '. &quot;' | first %}
+<li class="home-pub">
+  <span class="home-pub__title">{{ post.title }}</span><br>
+  <span class="home-pub__authors">{{ pub_authors }}</span><br>
+  <span class="home-pub__venue"><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}</span>
+  {% if post.excerpt contains 'Honorable Mention' %}<span class="home-pub__badge">Best Paper Honorable Mention</span>{% endif %}
+</li>

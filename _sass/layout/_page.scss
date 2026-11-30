@@ -455,3 +455,52 @@
     }
   }
 }
+
+/* Single-page home: keep section headings clear of the fixed masthead */
+html {
+  scroll-padding-top: 5em;
+}
+
+.home-anchor {
+  display: block;
+}
+
+.home-pubs,
+.home-projects {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 1em;
+    line-height: 1.5;
+  }
+}
+
+.home-pub__title {
+  font-weight: bold;
+}
+
+.home-pub__venue {
+  opacity: 0.85;
+}
+
+.home-pub__badge {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.5em;
+  font-size: 0.75em;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  color: #c0392b;
+}
+
+.home-awards {
+  p {
+    margin: 1.2em 0 0.3em;
+  }
+
+  ul {
+    margin-top: 0;
+  }
+}

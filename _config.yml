@@ -31,6 +31,7 @@ author:
   employer         : "Hanyang University"
   uri              : # URL
   email            : "dmsco0223@hanyang.ac.kr" 
+  cv_pdf           : "Eunchae_Kim_CV.pdf" # put the PDF at files/Eunchae_Kim_CV.pdf
 
   # Academic websites
   academia         : # URL

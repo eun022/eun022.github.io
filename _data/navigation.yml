@@ -1,17 +1,18 @@
 # The following is the order of the links in the header of the website.
+# Every item points to a section on the single home page.
 
 main:
-  - title: "about"
-    url: /
+  - title: "About"
+    url: /#about
 
-  - title: "publications"
-    url: /publications/
+  - title: "Publications"
+    url: /#publications
 
-  - title: "projects"
-    url: /portfolio/
+  - title: "Projects"
+    url: /#projects
 
-  - title: "cv"
-    url: /cv/
+  - title: "Awards & Honors"
+    url: /#honors
 
-  - title: "teaching"
-    url: /teaching/
+  - title: "Teaching"
+    url: /#teaching
