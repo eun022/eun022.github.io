@@ -8,4 +8,5 @@
   <span class="home-pub__authors">{{ pub_authors }}</span><br>
   <span class="home-pub__venue"><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}</span>
   {% if post.excerpt contains 'Honorable Mention' %}<span class="home-pub__badge">Best Paper Honorable Mention</span>{% endif %}
+  {% if post.paperurl %}<br><a class="home-pub__link" href="{{ post.paperurl }}" target="_blank" rel="noopener">[Paper]</a>{% endif %}
 </li>
