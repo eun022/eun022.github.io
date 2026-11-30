@@ -13,11 +13,8 @@ My research sits between AI and human–computer interaction. I build systems th
 
 Research Interests
 ======
-* Haptics & force-feedback interaction
 * Human-centered AI
 * Multimodal interaction
-* Web & data accessibility
-* AI-driven UX (multimodal LLMs, AI agents, on-device AI)
 
 News
 ======

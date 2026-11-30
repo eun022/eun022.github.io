@@ -12,3 +12,6 @@ end
 
 gem 'kramdown', '>= 2.5'
 gem 'kramdown-parser-gfm'
+
+# Timezone data for local builds on Windows
+gem 'tzinfo-data' if Gem.win_platform?
