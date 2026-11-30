@@ -13,7 +13,7 @@ redirect_from:
 
 Hi, I’m **Eunchae Kim**, a Ph.D. student in the Department of Applied Artificial Intelligence at **Hanyang University**, advised by Prof. **Yongjae Yoo** at the Multimodal Intelligence and Interaction Laboratory (MILab).
 
-My research lies at the intersection of artificial intelligence and human–computer interaction, with a particular focus on haptics and human–robot interaction. I aim to explore how AI and multimodal interaction can enable new ways for humans to interact with intelligent systems and robots.
+My research interests lie at the intersection of artificial intelligence and human–computer interaction, with a particular interest in haptics and human–robot interaction. My work includes AI-driven multimodal accessibility and haptic feedback for human skill learning. I aim to explore how AI and multimodal interaction can enable new ways for humans to interact with intelligent systems and robots.
 
 **Research interests:** Human-centered AI, Multimodal interaction
 
