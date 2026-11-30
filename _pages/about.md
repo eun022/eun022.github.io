@@ -19,14 +19,24 @@ My research sits between AI and human–computer interaction. I build systems th
 
 ## Publications {#publications}
 
-{% for category in site.publication_category %}
-{% assign pubs = site.publications | where: "category", category[0] | sort: "date" | reverse %}
+{% assign pub_groups = "International|conferences:Conferences,intl_demos:Demonstrations;Domestic|domestic:Conferences,domestic_demos:Demonstrations" | split: ";" %}
+{% for group in pub_groups %}
+{% assign group_name = group | split: "|" | first %}
+{% assign group_cats = group | split: "|" | last | split: "," %}
+<div class="pub-group">
+<h3 class="pub-group__title">{{ group_name }}</h3>
+{% for gc in group_cats %}
+{% assign cat_key = gc | split: ":" | first %}
+{% assign cat_label = gc | split: ":" | last %}
+{% assign pubs = site.publications | where: "category", cat_key | sort: "date" | reverse %}
 {% if pubs.size > 0 %}
-<h3>{{ category[1].title }}</h3>
+<h4 class="pub-category">{{ cat_label }}</h4>
 <ul class="home-pubs">
 {% for post in pubs %}{% include home-publication.html %}{% endfor %}
 </ul>
 {% endif %}
+{% endfor %}
+</div>
 {% endfor %}
 
 ## Projects {#projects}

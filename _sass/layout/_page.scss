@@ -509,3 +509,60 @@ html {
   font-size: 0.9em;
   font-weight: bold;
 }
+
+/* Publications grouped as International / Domestic, then Conferences / Demonstrations */
+.pub-group {
+  margin-top: 2.2em;
+}
+
+.page__content h3.pub-group__title {
+  margin: 0 0 0.2em;
+  padding-bottom: 0.3em;
+  font-size: 1.35em;
+  border-bottom: 2px solid currentColor;
+}
+
+.page__content h4.pub-category {
+  margin: 1.4em 0 0.7em;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}
+
+/* Each publication in its own outlined box */
+.home-pubs li.home-pub {
+  margin-bottom: 0.9em;
+  padding: 0.9em 1.1em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+}
+
+/* Publication with a teaser image on the left */
+.home-pubs li.home-pub--teaser {
+  display: flex;
+  align-items: center;
+  gap: 1.1em;
+}
+
+.home-pub__teaser {
+  flex: 0 0 220px;
+  width: 220px;
+  border-radius: 6px;
+}
+
+.home-pub__body {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .home-pubs li.home-pub--teaser {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-pub__teaser {
+    flex-basis: auto;
+    width: 100%;
+  }
+}

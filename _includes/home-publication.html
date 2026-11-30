@@ -1,12 +1,16 @@
 {% comment %}
   Compact publication entry for the single-page home.
   Authors are taken from the citation, which starts with "Authors. &quot;Title.&quot; ...".
+  Optional front matter: teaser (image path under /images/, shown on the left), paperurl.
 {% endcomment %}
 {% assign pub_authors = post.citation | split: '. &quot;' | first %}
-<li class="home-pub">
-  <span class="home-pub__title">{{ post.title }}</span><br>
-  <span class="home-pub__authors">{{ pub_authors }}</span><br>
-  <span class="home-pub__venue"><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}</span>
-  {% if post.excerpt contains 'Honorable Mention' %}<span class="home-pub__badge">Best Paper Honorable Mention</span>{% endif %}
-  {% if post.paperurl %}<br><a class="home-pub__link" href="{{ post.paperurl }}" target="_blank" rel="noopener">[Paper]</a>{% endif %}
+<li class="home-pub{% if post.teaser %} home-pub--teaser{% endif %}">
+  {% if post.teaser %}<img class="home-pub__teaser" src="{{ base_path }}/images/{{ post.teaser }}" alt="Teaser figure for {{ post.title | escape }}" loading="lazy">{% endif %}
+  <div class="home-pub__body">
+    <span class="home-pub__title">{{ post.title }}</span><br>
+    <span class="home-pub__authors">{{ pub_authors }}</span><br>
+    <span class="home-pub__venue"><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}</span>
+    {% if post.excerpt contains 'Honorable Mention' %}<span class="home-pub__badge">Best Paper Honorable Mention</span>{% endif %}
+    {% if post.paperurl %}<br><a class="home-pub__link" href="{{ post.paperurl }}" target="_blank" rel="noopener">[Paper]</a>{% endif %}
+  </div>
 </li>
