@@ -1,6 +1,6 @@
 ---
 title: "Automatic Multimodal 4D Effects for Immersive Video"
-excerpt: "KOCCA research project (2024)"
+excerpt: "Research project (2024)"
 collection: portfolio
 ---
 
