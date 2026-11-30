@@ -579,3 +579,17 @@ html {
     font-size: 0.9em;
   }
 }
+
+/* Stronger breaks between the main home sections (Publications, Projects, ...) */
+.page__content h2 {
+  margin-top: 2.8em;
+  padding-bottom: 0.35em;
+  font-size: 1.6em;
+  border-bottom: 2px solid currentColor;
+}
+
+/* Same divider under the page title ("About") */
+.page__inner-wrap > header .page__title {
+  padding-bottom: 0.35em;
+  border-bottom: 2px solid currentColor;
+}
