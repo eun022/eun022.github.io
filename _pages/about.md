@@ -11,9 +11,9 @@ redirect_from:
 
 <span id="about" class="home-anchor"></span>
 
-Hi, I'm **Eunchae Kim**, a Ph.D. student in the Department of Applied Artificial Intelligence at **Hanyang University**, advised by Prof. **Yongjae Yoo** at the Multimodal Intelligence and Interaction Laboratory (MILab).
+Hi, I’m **Eunchae Kim**, a Ph.D. student in the Department of Applied Artificial Intelligence at **Hanyang University**, advised by Prof. **Yongjae Yoo** at the Multimodal Intelligence and Interaction Laboratory (MILab).
 
-My research sits between AI and human–computer interaction. I build systems that turn information into touch, sound and speech, so people can perceive and learn things they otherwise couldn't. Recent work includes making charts and graphics accessible to blind users with multimodal LLMs and refreshable tactile pin arrays, and using amplified force-feedback to teach dexterous skills in virtual environments.
+My research lies at the intersection of artificial intelligence and human–computer interaction, with a particular focus on haptics and human–robot interaction. I aim to explore how AI and multimodal interaction can enable new ways for humans to interact with intelligent systems and robots.
 
 **Research interests:** Human-centered AI, Multimodal interaction
 
