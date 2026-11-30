@@ -19,7 +19,7 @@ My research interests lie at the intersection of artificial intelligence and hum
 
 ## Publications {#publications}
 
-{% assign pub_groups = "International|conferences:Conferences,intl_demos:Demonstrations" | split: ";" %}
+{% assign pub_groups = "International Publications|conferences:Conferences,intl_demos:Demonstrations" | split: ";" %}
 {% for group in pub_groups %}
 {% assign group_name = group | split: "|" | first %}
 {% assign group_cats = group | split: "|" | last | split: "," %}
