@@ -52,8 +52,7 @@ My research interests lie at the intersection of artificial intelligence and hum
 <ul class="home-projects">
 {% for post in site.portfolio %}
 <li>
-  <span class="home-pub__title">{{ post.title }}</span> <span class="home-pub__venue">— {{ post.excerpt | strip_html }}</span><br>
-  {{ post.content | strip_html | strip }}
+  <span class="home-pub__title">{{ post.title }}</span> <span class="home-pub__venue">— {{ post.excerpt | strip_html }}</span>
 </li>
 {% endfor %}
 </ul>

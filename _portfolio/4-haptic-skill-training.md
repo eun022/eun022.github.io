@@ -1,5 +1,5 @@
 ---
-title: "Haptic Skill Training in VR"
+title: "Haptic Skill Training in Virtual Environments"
 excerpt: "Research project (2023 – 2026)"
 collection: portfolio
 ---
