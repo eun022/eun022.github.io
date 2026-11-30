@@ -19,7 +19,7 @@ My research sits between AI and human–computer interaction. I build systems th
 
 ## Publications {#publications}
 
-{% assign pub_groups = "International|conferences:Conferences,intl_demos:Demonstrations;Domestic|domestic:Conferences,domestic_demos:Demonstrations" | split: ";" %}
+{% assign pub_groups = "International|conferences:Conferences,intl_demos:Demonstrations" | split: ";" %}
 {% for group in pub_groups %}
 {% assign group_name = group | split: "|" | first %}
 {% assign group_cats = group | split: "|" | last | split: "," %}
@@ -38,6 +38,14 @@ My research sits between AI and human–computer interaction. I build systems th
 {% endfor %}
 </div>
 {% endfor %}
+
+<div class="pub-group">
+<h3 class="pub-group__title">Domestic Publications</h3>
+<ul class="domestic-pubs">
+  <li><b>HCI Korea 2026</b>: AI-Based Real-Time Audio–Tactile Chart Accessibility System for The Visually Impaired<br><span class="domestic-pubs__authors"><b>Eunchae Kim</b>, Jiyoung Park, Seung-gyeom Kim, Seoyong Nam, Yongjae Yoo</span></li>
+  <li><b>KCC 2024</b>: Needle Felting Education System Provides Force-feedback Haptic Guidance<br><span class="domestic-pubs__authors"><b>Eunchae Kim</b>, Yongjae Yoo</span></li>
+</ul>
+</div>
 
 ## Projects {#projects}
 

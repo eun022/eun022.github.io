@@ -566,3 +566,16 @@ html {
     width: 100%;
   }
 }
+
+/* Short domestic publication list */
+.domestic-pubs {
+  margin-top: 0.8em;
+
+  li {
+    margin-bottom: 0.7em;
+  }
+
+  &__authors {
+    font-size: 0.9em;
+  }
+}
